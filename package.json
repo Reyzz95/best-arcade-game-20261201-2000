@@ -1,0 +1,1 @@
+{"name":"scrapstorm-orbital-salvage","private":true,"type":"module","scripts":{"start":"node serve.ts","test":"node tests/simulation.mjs && node tests/browser-harness.mjs"}}
